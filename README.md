@@ -104,3 +104,7 @@ bash scripts/start.sh
 - [Структура базы данных](docs/architecture.md#база-данных)
 - [Swagger UI](http://localhost:18137/swagger-ui.html) и [OpenAPI](http://localhost:18137/v3/api-docs) после запуска
 - [Тестирование](docs/setup.md#проверки)
+
+## Лицензия
+
+[MIT](LICENSE) © 2026 Tim4ik77

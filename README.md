@@ -71,12 +71,10 @@
 
 ## Архитектура
 
-```mermaid
-flowchart LR
-    UI[React] -->|REST API| API[Spring Boot]
-    API -->|Spring JDBC| DB[(PostgreSQL)]
-    API -->|WebSocket| UI
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/architecture-dark.svg">
+  <img src="docs/architecture-light.svg" width="100%" alt="React обращается к Spring Boot через REST API и получает события по WebSocket. Сервер работает с PostgreSQL через Spring JDBC.">
+</picture>
 
 Запись на приём и проверка квот выполняются в одной транзакции. Ограничения PostgreSQL исключают двойную запись на одно время.
 
@@ -92,7 +90,10 @@ cd clinic
 bash scripts/start.sh
 ```
 
-После запуска откройте [кабинет пациента](http://localhost:18137/) или [вход для сотрудников](http://localhost:18137/staff/).
+| Интерфейс | Локальный адрес |
+| --- | --- |
+| Кабинет пациента | [localhost:18137](http://localhost:18137/) |
+| Портал сотрудников | [localhost:18137/staff](http://localhost:18137/staff/) |
 
 ## Документация
 

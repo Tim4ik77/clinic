@@ -59,13 +59,15 @@
 
 ## Скриншоты
 
-| Кабинет пациента | Опросники врача |
+| Кабинет пациента | Регистратура |
 | :---: | :---: |
-| [![Ближайший приём и история лечения](docs/screenshots/patient.png)](docs/screenshots/patient.png) | [![Конструктор опросников](docs/screenshots/questionnaire.png)](docs/screenshots/questionnaire.png) |
-| **Регистратура** | **Аналитика** |
-| [![Журнал записей пациентов](docs/screenshots/registrar.png)](docs/screenshots/registrar.png) | [![Отчёты администратора](docs/screenshots/analytics.png)](docs/screenshots/analytics.png) |
+| [![Ближайший приём и история лечения](docs/screenshots/patient.png)](docs/screenshots/patient.png) | [![Журнал записей пациентов](docs/screenshots/registrar.png)](docs/screenshots/registrar.png) |
+| **Рабочий день врача** | **Опросники врача** |
+| [![Расписание приёмов](docs/screenshots/doctor.png)](docs/screenshots/doctor.png) | [![Конструктор опросников](docs/screenshots/questionnaire.png)](docs/screenshots/questionnaire.png) |
 
-[Все скриншоты](docs/screenshots/README.md)
+<p align="center"><strong>Аналитика администратора</strong></p>
+
+[![Отчёты о приёмах и загрузке врачей](docs/screenshots/analytics.png)](docs/screenshots/analytics.png)
 
 ## Архитектура
 

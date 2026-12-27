@@ -78,8 +78,6 @@
   <img src="docs/architecture-components-light.svg" width="100%" alt="Два клиента React связаны с сервером Spring Boot через REST API и WebSocket. Сервер обращается к PostgreSQL через Spring JDBC.">
 </picture>
 
-[Исходник схемы для draw.io](docs/architecture.drawio)
-
 Контроллеры REST API передают запросы сервисам. Сервисы проверяют права доступа, выполняют бизнес-логику и управляют транзакциями. Планировщик запускает фоновые задачи по расписанию.
 
 После сохранения изменений сервер отправляет событие по WebSocket. Клиент запрашивает обновлённые данные через REST API.

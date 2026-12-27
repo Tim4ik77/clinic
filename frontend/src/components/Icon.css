@@ -1,0 +1,4 @@
+.clinic-icon { --detail: #675038; }
+.sidebar .clinic-icon, .button.primary .clinic-icon, .visit-bar .clinic-icon { --detail: #ffda98; }
+.sidebar .nav-item .clinic-icon { width: 21px; height: 21px; }
+.confirm-icon .clinic-icon, .danger .clinic-icon, .alert-error .clinic-icon { --detail: currentColor; }

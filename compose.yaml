@@ -1,0 +1,61 @@
+services:
+  db:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: clinic
+      POSTGRES_USER: clinic
+      POSTGRES_PASSWORD: ${CLINIC_DB_PASSWORD:?Set CLINIC_DB_PASSWORD in .env}
+      TZ: Europe/Moscow
+    volumes:
+      - clinic-data:/var/lib/postgresql/data
+      - ./db:/docker-entrypoint-initdb.d:ro
+    healthcheck:
+      test: ["CMD", "pg_isready", "-h", "127.0.0.1", "-U", "clinic", "-d", "clinic"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+  app:
+    build: .
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      POSTGRES_URL: jdbc:postgresql://db:5432/clinic
+      POSTGRES_USERNAME: clinic
+      POSTGRES_PASSWORD: ${CLINIC_DB_PASSWORD:?Set CLINIC_DB_PASSWORD in .env}
+      CORS_ALLOWED_ORIGINS: http://localhost:18137,http://127.0.0.1:18137,http://localhost:18237,http://127.0.0.1:18237,https://localhost:18447
+      DEMO_PASSWORD: ${DEMO_PASSWORD:-}
+      JWT_SECRET: ${CLINIC_JWT_SECRET:?Set CLINIC_JWT_SECRET in .env}
+      TZ: Europe/Moscow
+    ports:
+      - "127.0.0.1:18137:18131"
+  https:
+    image: caddy:2-alpine
+    restart: unless-stopped
+    depends_on: [app]
+    ports:
+      - "127.0.0.1:18447:443"
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - clinic-tls:/data
+  backup:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      PGHOST: db
+      PGUSER: clinic
+      PGDATABASE: clinic
+      PGPASSWORD: ${CLINIC_DB_PASSWORD}
+      TZ: Europe/Moscow
+    volumes:
+      - ./backups:/backups
+      - ./scripts/backup.sh:/backup.sh:ro
+    entrypoint: ["sh", "/backup.sh"]
+volumes:
+  clinic-tls:
+  clinic-data:

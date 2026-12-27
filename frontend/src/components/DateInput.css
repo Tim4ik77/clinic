@@ -1,0 +1,87 @@
+.date-input { position: relative; min-width: 0; width: 100%; }
+.date-input > input { padding-right: 36px; }
+.date-input > input::-webkit-calendar-picker-indicator { display: none; }
+.date-trigger {
+  position: absolute;
+  top: 1px;
+  right: 1px;
+  bottom: 1px;
+  width: 34px;
+  display: grid;
+  place-items: center;
+  padding: 0;
+  background: transparent;
+  color: var(--primary);
+  border: none;
+  border-radius: var(--radius-sm);
+}
+.date-trigger:hover, .date-trigger[aria-expanded=true] { background: var(--primary-soft); }
+.date-popup {
+  position: fixed;
+  inset: auto;
+  margin: 0;
+  width: min(328px, 100vw - 16px);
+  max-width: none;
+  max-height: calc(100dvh - 16px);
+  padding: 12px;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius);
+  background: var(--surface);
+  color: var(--ink);
+  box-shadow: 0 8px 30px #102f2226;
+  font: 500 14px/1.4 "Manrope Variable", sans-serif;
+  text-align: left;
+}
+.date-popup::backdrop { background: transparent; }
+.date-popup .rdp-month { position: relative; }
+.date-popup .rdp-button_previous, .date-popup .rdp-button_next {
+  position: absolute;
+  top: 0;
+  width: 36px;
+  height: 38px;
+  display: grid;
+  place-items: center;
+  border: 0;
+  border-radius: 4px;
+  background: transparent;
+}
+.date-popup .rdp-button_previous { left: 0; }
+.date-popup .rdp-button_next { right: 0; }
+.date-popup .rdp-chevron { fill: var(--primary); width: 17px; height: 17px; }
+.date-popup .rdp-dropdowns, .date-popup .rdp-caption_label {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  height: 38px;
+  font-weight: 700;
+}
+.date-popup .rdp-dropdown_root { position: relative; padding-inline: 5px; border-radius: 4px; }
+.date-popup .rdp-caption_label { text-transform: capitalize; }
+.date-popup .rdp-dropdown { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; cursor: pointer; }
+.date-popup .rdp-dropdown_root:focus-within { outline: 2px solid var(--primary); }
+.date-popup .rdp-month_grid { width: 100%; table-layout: fixed; border-collapse: collapse; margin-block: 6px; }
+.date-popup .rdp-weekday { font-size: 12px; color: var(--muted); font-weight: 600; padding-block: 6px; }
+.date-popup .rdp-day { padding: 1px; }
+.date-popup .rdp-day_button {
+  height: 36px;
+  width: 100%;
+  border-radius: var(--radius-sm);
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--ink);
+  font-variant-numeric: tabular-nums;
+}
+.date-popup .rdp-today button { border-color: var(--oak); color: var(--oak); font-weight: 750; }
+.date-popup .rdp-root button:enabled:hover, .date-popup .rdp-dropdown_root:hover { background: var(--primary-soft); }
+.date-popup .rdp-root .rdp-selected button, .date-popup .rdp-root .rdp-selected button:hover {
+  border-color: var(--primary); color: white; background: var(--primary); font-weight: 700;
+}
+.date-popup button:disabled { opacity: .35; cursor: not-allowed; }
+.date-popup .date-time, .date-popup .date-footer {
+  display: flex; align-items: center; justify-content: space-between;
+  gap: 8px; border-top: 1px solid var(--line); padding-top: 8px;
+}
+.date-popup .date-time { margin-bottom: 8px; }
+.date-popup .date-time input { width: 118px; min-height: 36px; padding: 4px 8px; }
+.date-popup .date-footer .link-button { min-height: 32px; }

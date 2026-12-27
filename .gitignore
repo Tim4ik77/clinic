@@ -1,0 +1,60 @@
+# Backend build output
+backend/target/
+
+# Frontend dependencies and build output
+frontend/node_modules/
+frontend/dist/
+frontend/dist-ssr/
+
+# Frontend copied into the backend jar by scripts/build.sh
+backend/src/main/resources/static/
+
+# Local database backups and logs
+backups/
+*.log
+
+# IDE and OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Local environment overrides
+.env
+.env.local
+
+# Published bundles (generated locally)
+*.bundle
+*.bundle.sha256
+
+# Локальные данные, окружения и сборки
+.env.*
+!.env.example
+__pycache__/
+*.pyc
+*.dump
+*.sql.gz
+*.zip
+*.jar
+*.key
+*.pem
+accounts.csv
+snapshot/
+helios/
+compose.snapshot.yaml
+/preview.jpg
+
+# Локальное развёртывание и файлы доступа
+scripts/helios_*
+*pgpass*
+**/.pg_service.conf
+*.p12
+*.jks
+*.crt
+*.key.txt
+*.csv
+*.bak
+*.sql.part
+/helios*
+/load.sql
+/people.sql

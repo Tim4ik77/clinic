@@ -1,41 +1,65 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="920" height="308" viewBox="0 0 920 308" role="img" aria-labelledby="title description">
-  <title id="title">Три уровня системы</title>
-  <desc id="description">Клиент на React связан с сервером Spring Boot через REST API и WebSocket. Сервер обращается к PostgreSQL через Spring JDBC.</desc>
-  <g fill="#f4f8f5" stroke="#cddbd4">
-    <rect x="1" y="6" width="918" height="66" rx="6"/>
-    <rect x="1" y="121" width="918" height="66" rx="6"/>
-    <rect x="1" y="236" width="918" height="66" rx="6"/>
-    <path d="M248 20v38m0 77v38m0 77v38"/>
-  </g>
-  <g fill="none" stroke="#165e45" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M125 79v35m-6-29 6-6 6 6m-12 23 6 6 6-6M125 194v35m-6-29 6-6 6 6m-12 23 6 6 6-6"/>
-    <rect x="24" y="27" width="30" height="24" rx="3"/>
-    <path d="M24 34h30M30 30.5h.2m4 0h.2"/>
-    <rect x="24" y="141" width="30" height="10" rx="2"/>
-    <rect x="24" y="157" width="30" height="10" rx="2"/>
-    <path d="M30 146h6m-6 16h6m12-16h.2m-.2 16h.2"/>
-    <ellipse cx="39" cy="259" rx="14" ry="5"/>
-    <path d="M25 259v19a14 5 0 0 0 28 0v-19M25 268a14 5 0 0 0 28 0"/>
-  </g>
-  <g font-family="Arial, Helvetica, sans-serif">
-    <g fill="#172e28" font-size="21" font-weight="bold">
-      <text x="72" y="46">Интерфейс</text>
-      <text x="72" y="161">Сервер</text>
-      <text x="72" y="276">База данных</text>
-    </g>
-    <g fill="#41554e" font-size="18">
-      <text x="274" y="45">Кабинет пациента и портал сотрудников</text>
-      <text x="274" y="160">Контроллеры, сервисы и контроль доступа</text>
-      <text x="274" y="275">Таблицы, представления и ограничения целостности</text>
-    </g>
-    <g fill="#165e45" font-weight="bold" font-size="18" text-anchor="end">
-      <text x="895" y="45">React</text>
-      <text x="895" y="160">Spring Boot</text>
-      <text x="895" y="275">PostgreSQL</text>
-    </g>
-    <g fill="#41554e" font-size="16">
-      <text x="144" y="102">REST API и WebSocket</text>
-      <text x="144" y="217">Spring JDBC</text>
-    </g>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="460" viewBox="0 0 1200 460" font-family="Arial, Helvetica, sans-serif">
+<title>Архитектура поликлиники</title>
+<rect width="1200" height="460" rx="12" fill="#fafaf6"/>
+<rect x="360" y="22" width="483" height="416" rx="10" fill="none" stroke="#a6bcb0" stroke-width="1.8" stroke-dasharray="7 6"/>
+<text x="601" y="69.1" fill="#173c30" text-anchor="middle" font-size="26" font-weight="700">Spring Boot</text>
+<rect x="22" y="55" width="242" height="146" rx="8" fill="#ffffff" stroke="#a6bcb0" stroke-width="1.8" />
+<polyline points="23,87 263,87" fill="none" stroke="#a6bcb0" stroke-width="2.3" stroke-linejoin="round" />
+<rect x="36" y="68" width="5" height="5" rx="2.5" fill="#a6bcb0" stroke="none" stroke-width="1.8" />
+<rect x="48" y="68" width="5" height="5" rx="2.5" fill="#a6bcb0" stroke="none" stroke-width="1.8" />
+<rect x="60" y="68" width="5" height="5" rx="2.5" fill="#a6bcb0" stroke="none" stroke-width="1.8" />
+<text x="221" y="76.6" fill="#43584e" text-anchor="middle" font-size="16" font-weight="700">React</text>
+<g transform="translate(121.0 105.0)"><g transform="scale(1.83333)" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16.5 7A4.5 4.5 0 1 1 7.5 7 4.5 4.5 0 1 1 16.5 7M4 21V19Q4 14 10 14H14Q20 14 20 19V21Z" stroke="#196047" /><path d="M9 14H15L12 18Z" stroke="#71533b" /></g></g>
+<text x="143" y="179" fill="#173c30" text-anchor="middle" font-size="20" font-weight="700">Кабинет пациента</text>
+<rect x="22" y="259" width="242" height="146" rx="8" fill="#ffffff" stroke="#a6bcb0" stroke-width="1.8" />
+<polyline points="23,291 263,291" fill="none" stroke="#a6bcb0" stroke-width="2.3" stroke-linejoin="round" />
+<rect x="36" y="272" width="5" height="5" rx="2.5" fill="#a6bcb0" stroke="none" stroke-width="1.8" />
+<rect x="48" y="272" width="5" height="5" rx="2.5" fill="#a6bcb0" stroke="none" stroke-width="1.8" />
+<rect x="60" y="272" width="5" height="5" rx="2.5" fill="#a6bcb0" stroke="none" stroke-width="1.8" />
+<text x="221" y="280.6" fill="#43584e" text-anchor="middle" font-size="16" font-weight="700">React</text>
+<g transform="translate(121.0 309.0)"><g transform="scale(1.83333)" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4V8C4 15 14 15 14 8V4M9 13V16C9 23 19 23 19 16V14" stroke="#196047" /><path d="M3 2H7V6H3ZM11 2H15V6H11ZM19 7a3.5 3.5 0 1 1 0 7 3.5 3.5 0 1 1 0-7" stroke="#71533b" /><path d="M19 10.5h.01" stroke="#71533b" /></g></g>
+<text x="143" y="383" fill="#173c30" text-anchor="middle" font-size="20" font-weight="700">Портал сотрудников</text>
+<polyline points="265,128 298,128 298,332 265,332" fill="none" stroke="#476958" stroke-width="2.3" stroke-linejoin="round" />
+<polyline points="298,230 331,230" fill="none" stroke="#476958" stroke-width="2.3" stroke-linejoin="round" />
+<polyline points="331,230 331,155 385,155" fill="none" stroke="#476958" stroke-width="2.3" stroke-linejoin="round" />
+<path transform="translate(385 155) rotate(0)" d="M0 0L-11 -5.5V5.5Z" fill="#476958"/>
+<polyline points="385,341 331,341 331,230" fill="none" stroke="#71533b" stroke-width="2.3" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path transform="translate(331 230) rotate(-90)" d="M0 0L-11 -5.5V5.5Z" fill="#71533b"/>
+<rect x="294" y="226" width="8" height="8" rx="4" fill="#476958" stroke="none" stroke-width="1.8" />
+<rect x="327" y="226" width="8" height="8" rx="4" fill="#476958" stroke="none" stroke-width="1.8" />
+<rect x="386" y="96" width="175" height="118" rx="6" fill="#ffffff" stroke="#a6bcb0" stroke-width="1.8" />
+<g transform="translate(456.0 110.0)"><g transform="scale(1.41667)" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 6L1 12L7 18M17 6L23 12L17 18" stroke="#196047" /><path d="M14 3L10 21" stroke="#71533b" /></g></g>
+<text x="473" y="170.35" fill="#173c30" text-anchor="middle" font-size="21" font-weight="700">REST API</text>
+<text x="473" y="195.95" fill="#43584e" text-anchor="middle" font-size="17" font-weight="400">Контроллеры</text>
+<rect x="386" y="282" width="175" height="118" rx="6" fill="#ffffff" stroke="#a6bcb0" stroke-width="1.8" />
+<g transform="translate(456.0 296.0)"><g transform="scale(1.41667)" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 4Q-3 12 6 20M18 4Q27 12 18 20M9 7Q3 12 9 17M15 7Q21 12 15 17" stroke="#196047" /><path d="M14 12a2 2 0 1 1-4 0a2 2 0 1 1 4 0" stroke="#71533b" /></g></g>
+<text x="473" y="356.35" fill="#173c30" text-anchor="middle" font-size="21" font-weight="700">WebSocket</text>
+<text x="473" y="381.95" fill="#43584e" text-anchor="middle" font-size="17" font-weight="400">Обновления</text>
+<rect x="625" y="96" width="193" height="142" rx="6" fill="#144b39" stroke="none" stroke-width="1.8" />
+<g transform="translate(703.0 111.0)"><g transform="scale(1.50000)" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6L12 2L21 6L12 10ZM3 12L12 16L21 12M3 18L12 22L21 18" stroke="#ffe2aa" /></g></g>
+<text x="721" y="175.7" fill="#ffffff" text-anchor="middle" font-size="22" font-weight="700">Сервисы</text>
+<text x="721" y="209.95" fill="#d7ebdf" text-anchor="middle" font-size="17" font-weight="400">Бизнес-логика</text>
+<rect x="625" y="282" width="193" height="118" rx="6" fill="#eef4ed" stroke="#a6bcb0" stroke-width="1.8" />
+<g transform="translate(704.0 298.0)"><g transform="scale(1.41667)" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3A9 9 0 1 1 3 12M12 7V12L16 14" stroke="#196047" /><path d="M2 5H8V7H2ZM4 9H8V11H4Z" stroke="#71533b" /></g></g>
+<text x="721" y="358" fill="#173c30" text-anchor="middle" font-size="20" font-weight="700">Планировщик</text>
+<text x="721" y="383.95" fill="#43584e" text-anchor="middle" font-size="17" font-weight="400">Фоновые задачи</text>
+<polyline points="562,155 624,155" fill="none" stroke="#476958" stroke-width="2.3" stroke-linejoin="round" />
+<path transform="translate(624 155) rotate(0)" d="M0 0L-11 -5.5V5.5Z" fill="#476958"/>
+<polyline points="625,205 593,205 593,341 562,341" fill="none" stroke="#71533b" stroke-width="2.3" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path transform="translate(562 341) rotate(180)" d="M0 0L-11 -5.5V5.5Z" fill="#71533b"/>
+<polyline points="721,281 721,239" fill="none" stroke="#476958" stroke-width="2.3" stroke-linejoin="round" />
+<path transform="translate(721 239) rotate(-90)" d="M0 0L-11 -5.5V5.5Z" fill="#476958"/>
+<polyline points="820,167 992,167" fill="none" stroke="#476958" stroke-width="2.3" stroke-linejoin="round" />
+<path transform="translate(992 167) rotate(0)" d="M0 0L-11 -5.5V5.5Z" fill="#476958"/>
+<path transform="translate(820 167) rotate(180)" d="M0 0L-11 -5.5V5.5Z" fill="#476958"/>
+<text x="919" y="150.3" fill="#43584e" text-anchor="middle" font-size="18" font-weight="700">Spring JDBC</text>
+<g transform="translate(995 92)"><path d="M2 25V126a88 24 0 0 0 176 0V25" fill="#eef4ed" stroke="#196047" stroke-width="2.2"/><ellipse cx="90" cy="25" rx="88" ry="23" fill="#ffffff" stroke="#196047" stroke-width="2.2"/><path d="M2 110a88 24 0 0 0 176 0" fill="none" stroke="#196047" stroke-width="1.8"/></g>
+<text x="1085" y="183.7" fill="#173c30" text-anchor="middle" font-size="22" font-weight="700">PostgreSQL</text>
+<text x="1085" y="209.6" fill="#43584e" text-anchor="middle" font-size="16" font-weight="400">PL/pgSQL</text>
+<polyline points="986,324 1038,324" fill="none" stroke="#476958" stroke-width="2.3" stroke-linejoin="round" />
+<path transform="translate(1038 324) rotate(0)" d="M0 0L-11 -5.5V5.5Z" fill="#476958"/>
+<polyline points="986,360 1038,360" fill="none" stroke="#71533b" stroke-width="2.3" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path transform="translate(1038 360) rotate(0)" d="M0 0L-11 -5.5V5.5Z" fill="#71533b"/>
+<text x="1101" y="330.3" fill="#43584e" text-anchor="middle" font-size="18" font-weight="400">Запросы</text>
+<text x="1101" y="366.3" fill="#43584e" text-anchor="middle" font-size="18" font-weight="400">События</text>
 </svg>

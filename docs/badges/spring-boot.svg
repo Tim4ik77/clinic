@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="130" height="22" role="img" aria-label="Spring Boot 3.2.5">
+  <rect width="130" height="22" fill="#39433f"/>
+  <rect x="82" width="48" height="22" fill="#417e2c"/>
+  <g fill="#fff" text-anchor="middle" font-family="Verdana, DejaVu Sans, sans-serif" font-size="11">
+    <text x="41" y="15">Spring Boot</text>
+    <text x="106" y="15">3.2.5</text>
+  </g>
+</svg>

@@ -74,9 +74,11 @@
 Кабинет пациента и портал сотрудников написаны на React. Оба приложения работают с одним сервером на Spring Boot.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/architecture-dark.svg">
-  <img src="docs/architecture-light.svg" width="100%" alt="Два клиента React используют REST API и WebSocket. Сервисы Spring Boot обрабатывают запросы и фоновые задачи и работают с PostgreSQL через Spring JDBC.">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/architecture-components-dark.svg">
+  <img src="docs/architecture-components-light.svg" width="100%" alt="Два клиента React связаны с сервером Spring Boot через REST API и WebSocket. Сервер обращается к PostgreSQL через Spring JDBC.">
 </picture>
+
+[Исходник схемы для draw.io](docs/architecture.drawio)
 
 Контроллеры REST API передают запросы сервисам. Сервисы проверяют права доступа, выполняют бизнес-логику и управляют транзакциями. Планировщик запускает фоновые задачи по расписанию.
 
